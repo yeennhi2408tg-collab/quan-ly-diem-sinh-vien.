@@ -111,5 +111,5 @@ st.pyplot(fig)
 # 12. Thong tin nguoi thuc hien
 st.divider()
 
-st.caption("Nguoi thuc hien: Nguyễn Yến Nhi")
+st.caption("Nguoi thuc hien: NGUYEN YEN NHI")
 st.caption("MSSV: 082308012933")
